@@ -1,0 +1,22 @@
+# Google Gen AI SDK (New)
+google-genai>=0.3.0
+
+# PDF Processing (NO LLM)
+PyPDF2>=3.0.0
+pdfplumber>=0.10.0
+
+# ArXiv API
+arxiv>=2.0.0
+
+# Utilities
+python-dotenv>=1.0.0
+pydantic>=2.5.0
+pydantic-settings>=2.1.0
+loguru>=0.7.0
+
+# CLI
+click>=8.1.0
+rich>=13.0.0
+
+# Testing
+pytest>=7.4.0

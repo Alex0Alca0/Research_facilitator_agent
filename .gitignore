@@ -1,0 +1,94 @@
+# Environment
+.env
+.env.local
+venv/
+env/
+ENV/
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Logs
+logs/
+*.log
+
+# Output directories
+mvp/output/
+output/
+generated/
+
+# Node modules (for React preview)
+node_modules/
+package-lock.json
+yarn.lock
+dist/
+.cache/
+
+# Database
+*.db
+*.sqlite
+*.sqlite3
+
+# Temporary files
+tmp/
+temp/
+*.tmp
+
+# Screenshots and media
+screenshots/
+*.png
+*.jpg
+*.jpeg
+!docs/**/*.png
+!docs/**/*.jpg
+
+# Test coverage
+.coverage
+htmlcov/
+.pytest_cache/
+
+# Jupyter notebooks
+.ipynb_checkpoints/
+
+# PDFs (downloaded papers)
+*.pdf
+!docs/**/*.pdf
+
+# Celery
+celerybeat-schedule
+celerybeat.pid
+
+# Playwright
+.playwright/
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
